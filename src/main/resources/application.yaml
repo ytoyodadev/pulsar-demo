@@ -1,0 +1,14 @@
+server:
+  port: 9191
+
+spring:
+  application:
+    name: pulsar_demo
+  pulsar:
+    client:
+      service-url: pulsar://localhost:6650
+    producer:
+      topic-name: jt-plain-topic
+    consumer:
+      subscription:
+        name: my-subscription

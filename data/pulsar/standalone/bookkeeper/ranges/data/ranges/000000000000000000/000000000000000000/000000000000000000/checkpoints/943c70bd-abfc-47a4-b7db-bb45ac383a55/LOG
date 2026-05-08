@@ -1,0 +1,531 @@
+2026/05/08-16:20:34.765763 7ffe224b2700 RocksDB version: 6.10.2
+2026/05/08-16:20:34.765885 7ffe224b2700 Git sha rocksdb_build_git_sha:
+2026/05/08-16:20:34.765888 7ffe224b2700 Compile date Jun 28 2020
+2026/05/08-16:20:34.765890 7ffe224b2700 DB SUMMARY
+2026/05/08-16:20:34.765986 7ffe224b2700 CURRENT file:  CURRENT
+2026/05/08-16:20:34.766015 7ffe224b2700 MANIFEST file:  MANIFEST-000004 size: 257 Bytes
+2026/05/08-16:20:34.766020 7ffe224b2700 SST files in /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/current dir, Total Num: 2, files: 000009.sst 000010.sst 
+2026/05/08-16:20:34.766021 7ffe224b2700 Write Ahead Log file in /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/current: 
+2026/05/08-16:20:34.766039 7ffe224b2700                         Options.error_if_exists: 0
+2026/05/08-16:20:34.766041 7ffe224b2700                       Options.create_if_missing: 1
+2026/05/08-16:20:34.766042 7ffe224b2700                         Options.paranoid_checks: 1
+2026/05/08-16:20:34.766043 7ffe224b2700                                     Options.env: 0x7ffe79ecff20
+2026/05/08-16:20:34.766044 7ffe224b2700                                      Options.fs: Posix File System
+2026/05/08-16:20:34.766045 7ffe224b2700                                Options.info_log: 0x7ffee002c400
+2026/05/08-16:20:34.766046 7ffe224b2700                Options.max_file_opening_threads: 16
+2026/05/08-16:20:34.766048 7ffe224b2700                              Options.statistics: (nil)
+2026/05/08-16:20:34.766050 7ffe224b2700                               Options.use_fsync: 0
+2026/05/08-16:20:34.766051 7ffe224b2700                       Options.max_log_file_size: 0
+2026/05/08-16:20:34.766052 7ffe224b2700                  Options.max_manifest_file_size: 1073741824
+2026/05/08-16:20:34.766052 7ffe224b2700                   Options.log_file_time_to_roll: 0
+2026/05/08-16:20:34.766053 7ffe224b2700                       Options.keep_log_file_num: 1000
+2026/05/08-16:20:34.766054 7ffe224b2700                    Options.recycle_log_file_num: 0
+2026/05/08-16:20:34.766055 7ffe224b2700                         Options.allow_fallocate: 1
+2026/05/08-16:20:34.766055 7ffe224b2700                        Options.allow_mmap_reads: 0
+2026/05/08-16:20:34.766056 7ffe224b2700                       Options.allow_mmap_writes: 0
+2026/05/08-16:20:34.766057 7ffe224b2700                        Options.use_direct_reads: 0
+2026/05/08-16:20:34.766058 7ffe224b2700                        Options.use_direct_io_for_flush_and_compaction: 0
+2026/05/08-16:20:34.766059 7ffe224b2700          Options.create_missing_column_families: 1
+2026/05/08-16:20:34.766060 7ffe224b2700                              Options.db_log_dir: 
+2026/05/08-16:20:34.766061 7ffe224b2700                                 Options.wal_dir: /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/current
+2026/05/08-16:20:34.766061 7ffe224b2700                Options.table_cache_numshardbits: 6
+2026/05/08-16:20:34.766062 7ffe224b2700                      Options.max_subcompactions: 1
+2026/05/08-16:20:34.766063 7ffe224b2700                         Options.WAL_ttl_seconds: 0
+2026/05/08-16:20:34.766064 7ffe224b2700                       Options.WAL_size_limit_MB: 0
+2026/05/08-16:20:34.766065 7ffe224b2700                        Options.max_write_batch_group_size_bytes: 1048576
+2026/05/08-16:20:34.766065 7ffe224b2700             Options.manifest_preallocation_size: 4194304
+2026/05/08-16:20:34.766066 7ffe224b2700                     Options.is_fd_close_on_exec: 1
+2026/05/08-16:20:34.766067 7ffe224b2700                   Options.advise_random_on_open: 1
+2026/05/08-16:20:34.766068 7ffe224b2700                    Options.db_write_buffer_size: 0
+2026/05/08-16:20:34.766068 7ffe224b2700                    Options.write_buffer_manager: 0x7ffee001a300
+2026/05/08-16:20:34.766069 7ffe224b2700         Options.access_hint_on_compaction_start: 1
+2026/05/08-16:20:34.766070 7ffe224b2700  Options.new_table_reader_for_compaction_inputs: 0
+2026/05/08-16:20:34.766071 7ffe224b2700           Options.random_access_max_buffer_size: 1048576
+2026/05/08-16:20:34.766097 7ffe224b2700                      Options.use_adaptive_mutex: 0
+2026/05/08-16:20:34.766099 7ffe224b2700                            Options.rate_limiter: (nil)
+2026/05/08-16:20:34.766100 7ffe224b2700     Options.sst_file_manager.rate_bytes_per_sec: 0
+2026/05/08-16:20:34.766101 7ffe224b2700                       Options.wal_recovery_mode: 2
+2026/05/08-16:20:34.766102 7ffe224b2700                  Options.enable_thread_tracking: 0
+2026/05/08-16:20:34.766103 7ffe224b2700                  Options.enable_pipelined_write: 0
+2026/05/08-16:20:34.766104 7ffe224b2700                  Options.unordered_write: 0
+2026/05/08-16:20:34.766104 7ffe224b2700         Options.allow_concurrent_memtable_write: 1
+2026/05/08-16:20:34.766105 7ffe224b2700      Options.enable_write_thread_adaptive_yield: 1
+2026/05/08-16:20:34.766106 7ffe224b2700             Options.write_thread_max_yield_usec: 100
+2026/05/08-16:20:34.766107 7ffe224b2700            Options.write_thread_slow_yield_usec: 3
+2026/05/08-16:20:34.766108 7ffe224b2700                               Options.row_cache: None
+2026/05/08-16:20:34.766108 7ffe224b2700                              Options.wal_filter: None
+2026/05/08-16:20:34.766109 7ffe224b2700             Options.avoid_flush_during_recovery: 0
+2026/05/08-16:20:34.766110 7ffe224b2700             Options.allow_ingest_behind: 0
+2026/05/08-16:20:34.766111 7ffe224b2700             Options.preserve_deletes: 0
+2026/05/08-16:20:34.766112 7ffe224b2700             Options.two_write_queues: 0
+2026/05/08-16:20:34.766112 7ffe224b2700             Options.manual_wal_flush: 0
+2026/05/08-16:20:34.766113 7ffe224b2700             Options.atomic_flush: 0
+2026/05/08-16:20:34.766114 7ffe224b2700             Options.avoid_unnecessary_blocking_io: 0
+2026/05/08-16:20:34.766115 7ffe224b2700                 Options.persist_stats_to_disk: 0
+2026/05/08-16:20:34.766116 7ffe224b2700                 Options.write_dbid_to_manifest: 0
+2026/05/08-16:20:34.766116 7ffe224b2700                 Options.log_readahead_size: 0
+2026/05/08-16:20:34.766117 7ffe224b2700                 Options.file_checksum_gen_factory: Unknown
+2026/05/08-16:20:34.766118 7ffe224b2700                 Options.best_efforts_recovery: 0
+2026/05/08-16:20:34.766123 7ffe224b2700             Options.max_background_jobs: 12
+2026/05/08-16:20:34.766124 7ffe224b2700             Options.max_background_compactions: -1
+2026/05/08-16:20:34.766125 7ffe224b2700             Options.avoid_flush_during_shutdown: 0
+2026/05/08-16:20:34.766126 7ffe224b2700           Options.writable_file_max_buffer_size: 1048576
+2026/05/08-16:20:34.766127 7ffe224b2700             Options.delayed_write_rate : 16777216
+2026/05/08-16:20:34.766128 7ffe224b2700             Options.max_total_wal_size: 0
+2026/05/08-16:20:34.766128 7ffe224b2700             Options.delete_obsolete_files_period_micros: 21600000000
+2026/05/08-16:20:34.766129 7ffe224b2700                   Options.stats_dump_period_sec: 600
+2026/05/08-16:20:34.766130 7ffe224b2700                 Options.stats_persist_period_sec: 600
+2026/05/08-16:20:34.766131 7ffe224b2700                 Options.stats_history_buffer_size: 1048576
+2026/05/08-16:20:34.766132 7ffe224b2700                          Options.max_open_files: -1
+2026/05/08-16:20:34.766132 7ffe224b2700                          Options.bytes_per_sync: 0
+2026/05/08-16:20:34.766133 7ffe224b2700                      Options.wal_bytes_per_sync: 0
+2026/05/08-16:20:34.766134 7ffe224b2700                   Options.strict_bytes_per_sync: 0
+2026/05/08-16:20:34.766135 7ffe224b2700       Options.compaction_readahead_size: 0
+2026/05/08-16:20:34.766135 7ffe224b2700                  Options.max_background_flushes: -1
+2026/05/08-16:20:34.766136 7ffe224b2700 Compression algorithms supported:
+2026/05/08-16:20:34.766138 7ffe224b2700 	kZSTDNotFinalCompression supported: 1
+2026/05/08-16:20:34.766139 7ffe224b2700 	kZSTD supported: 1
+2026/05/08-16:20:34.766140 7ffe224b2700 	kXpressCompression supported: 0
+2026/05/08-16:20:34.766141 7ffe224b2700 	kLZ4HCCompression supported: 1
+2026/05/08-16:20:34.766192 7ffe224b2700 	kLZ4Compression supported: 1
+2026/05/08-16:20:34.766194 7ffe224b2700 	kBZip2Compression supported: 1
+2026/05/08-16:20:34.766195 7ffe224b2700 	kZlibCompression supported: 1
+2026/05/08-16:20:34.766195 7ffe224b2700 	kSnappyCompression supported: 1
+2026/05/08-16:20:34.766198 7ffe224b2700 Fast CRC32 supported: Not supported on x86
+2026/05/08-16:20:34.766828 7ffe224b2700 [/version_set.cc:4477] Recovering from manifest file: /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/current/MANIFEST-000004
+2026/05/08-16:20:34.766956 7ffe224b2700 [/column_family.cc:579] --------------- Options for column family [default]:
+2026/05/08-16:20:34.766959 7ffe224b2700               Options.comparator: leveldb.BytewiseComparator
+2026/05/08-16:20:34.766960 7ffe224b2700           Options.merge_operator: None
+2026/05/08-16:20:34.766960 7ffe224b2700        Options.compaction_filter: None
+2026/05/08-16:20:34.766961 7ffe224b2700        Options.compaction_filter_factory: None
+2026/05/08-16:20:34.766962 7ffe224b2700         Options.memtable_factory: SkipListFactory
+2026/05/08-16:20:34.766963 7ffe224b2700            Options.table_factory: BlockBasedTable
+2026/05/08-16:20:34.767016 7ffe224b2700            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x7ffee001a480)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 0
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  hash_index_allow_collision: 1
+  checksum: 0
+  no_block_cache: 0
+  block_cache: 0x7ffee00250b0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 67108864
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.000
+  block_cache_compressed: (nil)
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 1
+  read_amp_bytes_per_bit: 0
+  format_version: 2
+  enable_index_compression: 1
+  block_align: 0
+2026/05/08-16:20:34.767017 7ffe224b2700        Options.write_buffer_size: 33554432
+2026/05/08-16:20:34.767018 7ffe224b2700  Options.max_write_buffer_number: 3
+2026/05/08-16:20:34.767019 7ffe224b2700          Options.compression: LZ4
+2026/05/08-16:20:34.767020 7ffe224b2700                  Options.bottommost_compression: Disabled
+2026/05/08-16:20:34.767021 7ffe224b2700       Options.prefix_extractor: nullptr
+2026/05/08-16:20:34.767022 7ffe224b2700   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2026/05/08-16:20:34.767023 7ffe224b2700             Options.num_levels: 7
+2026/05/08-16:20:34.767024 7ffe224b2700        Options.min_write_buffer_number_to_merge: 1
+2026/05/08-16:20:34.767025 7ffe224b2700     Options.max_write_buffer_number_to_maintain: 0
+2026/05/08-16:20:34.767026 7ffe224b2700     Options.max_write_buffer_size_to_maintain: 0
+2026/05/08-16:20:34.767026 7ffe224b2700            Options.bottommost_compression_opts.window_bits: -14
+2026/05/08-16:20:34.767027 7ffe224b2700                  Options.bottommost_compression_opts.level: 32767
+2026/05/08-16:20:34.767028 7ffe224b2700               Options.bottommost_compression_opts.strategy: 0
+2026/05/08-16:20:34.767029 7ffe224b2700         Options.bottommost_compression_opts.max_dict_bytes: 0
+2026/05/08-16:20:34.767030 7ffe224b2700         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2026/05/08-16:20:34.767030 7ffe224b2700         Options.bottommost_compression_opts.parallel_threads: 1
+2026/05/08-16:20:34.767031 7ffe224b2700                  Options.bottommost_compression_opts.enabled: false
+2026/05/08-16:20:34.767032 7ffe224b2700            Options.compression_opts.window_bits: -14
+2026/05/08-16:20:34.767033 7ffe224b2700                  Options.compression_opts.level: 32767
+2026/05/08-16:20:34.767060 7ffe224b2700               Options.compression_opts.strategy: 0
+2026/05/08-16:20:34.767062 7ffe224b2700         Options.compression_opts.max_dict_bytes: 0
+2026/05/08-16:20:34.767062 7ffe224b2700         Options.compression_opts.zstd_max_train_bytes: 0
+2026/05/08-16:20:34.767063 7ffe224b2700         Options.compression_opts.parallel_threads: 1
+2026/05/08-16:20:34.767064 7ffe224b2700                  Options.compression_opts.enabled: false
+2026/05/08-16:20:34.767065 7ffe224b2700      Options.level0_file_num_compaction_trigger: 4
+2026/05/08-16:20:34.767066 7ffe224b2700          Options.level0_slowdown_writes_trigger: 20
+2026/05/08-16:20:34.767066 7ffe224b2700              Options.level0_stop_writes_trigger: 36
+2026/05/08-16:20:34.767067 7ffe224b2700                   Options.target_file_size_base: 67108864
+2026/05/08-16:20:34.767068 7ffe224b2700             Options.target_file_size_multiplier: 1
+2026/05/08-16:20:34.767069 7ffe224b2700                Options.max_bytes_for_level_base: 268435456
+2026/05/08-16:20:34.767069 7ffe224b2700 Options.level_compaction_dynamic_level_bytes: 0
+2026/05/08-16:20:34.767070 7ffe224b2700          Options.max_bytes_for_level_multiplier: 10.000000
+2026/05/08-16:20:34.767074 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2026/05/08-16:20:34.767075 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2026/05/08-16:20:34.767076 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2026/05/08-16:20:34.767076 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2026/05/08-16:20:34.767077 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2026/05/08-16:20:34.767078 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2026/05/08-16:20:34.767079 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2026/05/08-16:20:34.767080 7ffe224b2700       Options.max_sequential_skip_in_iterations: 8
+2026/05/08-16:20:34.767080 7ffe224b2700                    Options.max_compaction_bytes: 1677721600
+2026/05/08-16:20:34.767081 7ffe224b2700                        Options.arena_block_size: 4194304
+2026/05/08-16:20:34.767082 7ffe224b2700   Options.soft_pending_compaction_bytes_limit: 68719476736
+2026/05/08-16:20:34.767083 7ffe224b2700   Options.hard_pending_compaction_bytes_limit: 274877906944
+2026/05/08-16:20:34.767084 7ffe224b2700       Options.rate_limit_delay_max_milliseconds: 100
+2026/05/08-16:20:34.767085 7ffe224b2700                Options.disable_auto_compactions: 0
+2026/05/08-16:20:34.767086 7ffe224b2700                        Options.compaction_style: kCompactionStyleUniversal
+2026/05/08-16:20:34.767087 7ffe224b2700                          Options.compaction_pri: kMinOverlappingRatio
+2026/05/08-16:20:34.767088 7ffe224b2700 Options.compaction_options_universal.size_ratio: 1
+2026/05/08-16:20:34.767088 7ffe224b2700 Options.compaction_options_universal.min_merge_width: 2
+2026/05/08-16:20:34.767089 7ffe224b2700 Options.compaction_options_universal.max_merge_width: 4294967295
+2026/05/08-16:20:34.767090 7ffe224b2700 Options.compaction_options_universal.max_size_amplification_percent: 200
+2026/05/08-16:20:34.767091 7ffe224b2700 Options.compaction_options_universal.compression_size_percent: -1
+2026/05/08-16:20:34.767092 7ffe224b2700 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2026/05/08-16:20:34.767092 7ffe224b2700 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2026/05/08-16:20:34.767093 7ffe224b2700 Options.compaction_options_fifo.allow_compaction: 0
+2026/05/08-16:20:34.767096 7ffe224b2700                   Options.table_properties_collectors: 
+2026/05/08-16:20:34.767097 7ffe224b2700                   Options.inplace_update_support: 0
+2026/05/08-16:20:34.767098 7ffe224b2700                 Options.inplace_update_num_locks: 10000
+2026/05/08-16:20:34.767098 7ffe224b2700               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2026/05/08-16:20:34.767099 7ffe224b2700               Options.memtable_whole_key_filtering: 0
+2026/05/08-16:20:34.767122 7ffe224b2700   Options.memtable_huge_page_size: 0
+2026/05/08-16:20:34.767123 7ffe224b2700                           Options.bloom_locality: 0
+2026/05/08-16:20:34.767124 7ffe224b2700                    Options.max_successive_merges: 0
+2026/05/08-16:20:34.767125 7ffe224b2700                Options.optimize_filters_for_hits: 0
+2026/05/08-16:20:34.767125 7ffe224b2700                Options.paranoid_file_checks: 0
+2026/05/08-16:20:34.767126 7ffe224b2700                Options.force_consistency_checks: 0
+2026/05/08-16:20:34.767127 7ffe224b2700                Options.report_bg_io_stats: 0
+2026/05/08-16:20:34.767128 7ffe224b2700                               Options.ttl: 2592000
+2026/05/08-16:20:34.767129 7ffe224b2700          Options.periodic_compaction_seconds: 2592000
+2026/05/08-16:20:34.767267 7ffe224b2700 [/column_family.cc:579] --------------- Options for column family [.meta]:
+2026/05/08-16:20:34.767269 7ffe224b2700               Options.comparator: leveldb.BytewiseComparator
+2026/05/08-16:20:34.767270 7ffe224b2700           Options.merge_operator: None
+2026/05/08-16:20:34.767271 7ffe224b2700        Options.compaction_filter: None
+2026/05/08-16:20:34.767272 7ffe224b2700        Options.compaction_filter_factory: None
+2026/05/08-16:20:34.767272 7ffe224b2700         Options.memtable_factory: SkipListFactory
+2026/05/08-16:20:34.767273 7ffe224b2700            Options.table_factory: BlockBasedTable
+2026/05/08-16:20:34.767294 7ffe224b2700            table_factory options:   flush_block_policy_factory: FlushBlockBySizePolicyFactory (0x7ffee001a480)
+  cache_index_and_filter_blocks: 0
+  cache_index_and_filter_blocks_with_high_priority: 0
+  pin_l0_filter_and_index_blocks_in_cache: 0
+  pin_top_level_index_and_filter: 1
+  index_type: 0
+  data_block_index_type: 0
+  index_shortening: 1
+  data_block_hash_table_util_ratio: 0.750000
+  hash_index_allow_collision: 1
+  checksum: 0
+  no_block_cache: 0
+  block_cache: 0x7ffee00250b0
+  block_cache_name: LRUCache
+  block_cache_options:
+    capacity : 67108864
+    num_shard_bits : 6
+    strict_capacity_limit : 0
+    memory_allocator : None
+    high_pri_pool_ratio: 0.000
+  block_cache_compressed: (nil)
+  persistent_cache: (nil)
+  block_size: 4096
+  block_size_deviation: 10
+  block_restart_interval: 16
+  index_block_restart_interval: 1
+  metadata_block_size: 4096
+  partition_filters: 0
+  use_delta_encoding: 1
+  filter_policy: nullptr
+  whole_key_filtering: 1
+  verify_compression: 1
+  read_amp_bytes_per_bit: 0
+  format_version: 2
+  enable_index_compression: 1
+  block_align: 0
+2026/05/08-16:20:34.767296 7ffe224b2700        Options.write_buffer_size: 33554432
+2026/05/08-16:20:34.767296 7ffe224b2700  Options.max_write_buffer_number: 3
+2026/05/08-16:20:34.767297 7ffe224b2700          Options.compression: LZ4
+2026/05/08-16:20:34.767298 7ffe224b2700                  Options.bottommost_compression: Disabled
+2026/05/08-16:20:34.767299 7ffe224b2700       Options.prefix_extractor: nullptr
+2026/05/08-16:20:34.767300 7ffe224b2700   Options.memtable_insert_with_hint_prefix_extractor: nullptr
+2026/05/08-16:20:34.767301 7ffe224b2700             Options.num_levels: 7
+2026/05/08-16:20:34.767301 7ffe224b2700        Options.min_write_buffer_number_to_merge: 1
+2026/05/08-16:20:34.767302 7ffe224b2700     Options.max_write_buffer_number_to_maintain: 0
+2026/05/08-16:20:34.767303 7ffe224b2700     Options.max_write_buffer_size_to_maintain: 0
+2026/05/08-16:20:34.767304 7ffe224b2700            Options.bottommost_compression_opts.window_bits: -14
+2026/05/08-16:20:34.767304 7ffe224b2700                  Options.bottommost_compression_opts.level: 32767
+2026/05/08-16:20:34.767305 7ffe224b2700               Options.bottommost_compression_opts.strategy: 0
+2026/05/08-16:20:34.767306 7ffe224b2700         Options.bottommost_compression_opts.max_dict_bytes: 0
+2026/05/08-16:20:34.767307 7ffe224b2700         Options.bottommost_compression_opts.zstd_max_train_bytes: 0
+2026/05/08-16:20:34.767307 7ffe224b2700         Options.bottommost_compression_opts.parallel_threads: 1
+2026/05/08-16:20:34.767330 7ffe224b2700                  Options.bottommost_compression_opts.enabled: false
+2026/05/08-16:20:34.767331 7ffe224b2700            Options.compression_opts.window_bits: -14
+2026/05/08-16:20:34.767332 7ffe224b2700                  Options.compression_opts.level: 32767
+2026/05/08-16:20:34.767333 7ffe224b2700               Options.compression_opts.strategy: 0
+2026/05/08-16:20:34.767334 7ffe224b2700         Options.compression_opts.max_dict_bytes: 0
+2026/05/08-16:20:34.767334 7ffe224b2700         Options.compression_opts.zstd_max_train_bytes: 0
+2026/05/08-16:20:34.767335 7ffe224b2700         Options.compression_opts.parallel_threads: 1
+2026/05/08-16:20:34.767336 7ffe224b2700                  Options.compression_opts.enabled: false
+2026/05/08-16:20:34.767337 7ffe224b2700      Options.level0_file_num_compaction_trigger: 4
+2026/05/08-16:20:34.767338 7ffe224b2700          Options.level0_slowdown_writes_trigger: 20
+2026/05/08-16:20:34.767338 7ffe224b2700              Options.level0_stop_writes_trigger: 36
+2026/05/08-16:20:34.767339 7ffe224b2700                   Options.target_file_size_base: 67108864
+2026/05/08-16:20:34.767340 7ffe224b2700             Options.target_file_size_multiplier: 1
+2026/05/08-16:20:34.767341 7ffe224b2700                Options.max_bytes_for_level_base: 268435456
+2026/05/08-16:20:34.767341 7ffe224b2700 Options.level_compaction_dynamic_level_bytes: 0
+2026/05/08-16:20:34.767342 7ffe224b2700          Options.max_bytes_for_level_multiplier: 10.000000
+2026/05/08-16:20:34.767344 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[0]: 1
+2026/05/08-16:20:34.767345 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[1]: 1
+2026/05/08-16:20:34.767345 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[2]: 1
+2026/05/08-16:20:34.767346 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[3]: 1
+2026/05/08-16:20:34.767347 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[4]: 1
+2026/05/08-16:20:34.767348 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[5]: 1
+2026/05/08-16:20:34.767348 7ffe224b2700 Options.max_bytes_for_level_multiplier_addtl[6]: 1
+2026/05/08-16:20:34.767349 7ffe224b2700       Options.max_sequential_skip_in_iterations: 8
+2026/05/08-16:20:34.767350 7ffe224b2700                    Options.max_compaction_bytes: 1677721600
+2026/05/08-16:20:34.767351 7ffe224b2700                        Options.arena_block_size: 4194304
+2026/05/08-16:20:34.767351 7ffe224b2700   Options.soft_pending_compaction_bytes_limit: 68719476736
+2026/05/08-16:20:34.767352 7ffe224b2700   Options.hard_pending_compaction_bytes_limit: 274877906944
+2026/05/08-16:20:34.767353 7ffe224b2700       Options.rate_limit_delay_max_milliseconds: 100
+2026/05/08-16:20:34.767354 7ffe224b2700                Options.disable_auto_compactions: 0
+2026/05/08-16:20:34.767355 7ffe224b2700                        Options.compaction_style: kCompactionStyleUniversal
+2026/05/08-16:20:34.767356 7ffe224b2700                          Options.compaction_pri: kMinOverlappingRatio
+2026/05/08-16:20:34.767357 7ffe224b2700 Options.compaction_options_universal.size_ratio: 1
+2026/05/08-16:20:34.767357 7ffe224b2700 Options.compaction_options_universal.min_merge_width: 2
+2026/05/08-16:20:34.767358 7ffe224b2700 Options.compaction_options_universal.max_merge_width: 4294967295
+2026/05/08-16:20:34.767359 7ffe224b2700 Options.compaction_options_universal.max_size_amplification_percent: 200
+2026/05/08-16:20:34.767360 7ffe224b2700 Options.compaction_options_universal.compression_size_percent: -1
+2026/05/08-16:20:34.767360 7ffe224b2700 Options.compaction_options_universal.stop_style: kCompactionStopStyleTotalSize
+2026/05/08-16:20:34.767361 7ffe224b2700 Options.compaction_options_fifo.max_table_files_size: 1073741824
+2026/05/08-16:20:34.767362 7ffe224b2700 Options.compaction_options_fifo.allow_compaction: 0
+2026/05/08-16:20:34.767364 7ffe224b2700                   Options.table_properties_collectors: 
+2026/05/08-16:20:34.767365 7ffe224b2700                   Options.inplace_update_support: 0
+2026/05/08-16:20:34.767365 7ffe224b2700                 Options.inplace_update_num_locks: 10000
+2026/05/08-16:20:34.767382 7ffe224b2700               Options.memtable_prefix_bloom_size_ratio: 0.000000
+2026/05/08-16:20:34.767383 7ffe224b2700               Options.memtable_whole_key_filtering: 0
+2026/05/08-16:20:34.767384 7ffe224b2700   Options.memtable_huge_page_size: 0
+2026/05/08-16:20:34.767385 7ffe224b2700                           Options.bloom_locality: 0
+2026/05/08-16:20:34.767386 7ffe224b2700                    Options.max_successive_merges: 0
+2026/05/08-16:20:34.767386 7ffe224b2700                Options.optimize_filters_for_hits: 0
+2026/05/08-16:20:34.767387 7ffe224b2700                Options.paranoid_file_checks: 0
+2026/05/08-16:20:34.767388 7ffe224b2700                Options.force_consistency_checks: 0
+2026/05/08-16:20:34.767389 7ffe224b2700                Options.report_bg_io_stats: 0
+2026/05/08-16:20:34.767389 7ffe224b2700                               Options.ttl: 2592000
+2026/05/08-16:20:34.767390 7ffe224b2700          Options.periodic_compaction_seconds: 2592000
+2026/05/08-16:20:34.771845 7ffe224b2700 [/version_set.cc:4634] Recovered from manifest file:/pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/current/MANIFEST-000004 succeeded,manifest_file_number is 4, next_file_number is 12, last_sequence is 4, log_number is 3,prev_log_number is 0,max_column_family is 1,min_log_number_to_keep is 0
+2026/05/08-16:20:34.771857 7ffe224b2700 [/version_set.cc:4643] Column family [default] (ID 0), log number is 3
+2026/05/08-16:20:34.771859 7ffe224b2700 [/version_set.cc:4643] Column family [.meta] (ID 1), log number is 3
+2026/05/08-16:20:34.776147 7ffe224b2700 DB pointer 0x7ffee0034c20
+2026/05/08-16:20:34.776524 7ffe2afe9700 [/db_impl/db_impl.cc:854] ------- DUMPING STATS -------
+2026/05/08-16:20:34.776578 7ffe2afe9700 [/db_impl/db_impl.cc:855] 
+** DB Stats **
+Uptime(secs): 0.0 total, 0.0 interval
+Cumulative writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 0 writes, 0 keys, 0 commit groups, 0.0 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 MB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [default] **
+
+** Compaction Stats [.meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [.meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [.meta] **
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [default] **
+
+** Compaction Stats [.meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [.meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 0.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [.meta] **
+2026/05/08-16:30:34.779237 7ffe2afe9700 [/db_impl/db_impl.cc:854] ------- DUMPING STATS -------
+2026/05/08-16:30:34.780561 7ffe2afe9700 [/db_impl/db_impl.cc:855] 
+** DB Stats **
+Uptime(secs): 600.0 total, 600.0 interval
+Cumulative writes: 1 writes, 0 keys, 1 commit groups, 0.5 writes per commit group, ingest: 0.00 GB, 0.00 MB/s
+Cumulative WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 GB, 0.00 MB/s
+Cumulative stall: 00:00:0.000 H:M:S, 0.0 percent
+Interval writes: 1 writes, 0 keys, 1 commit groups, 0.5 writes per commit group, ingest: 0.00 MB, 0.00 MB/s
+Interval WAL: 0 writes, 0 syncs, 0.00 writes per sync, written: 0.00 MB, 0.00 MB/s
+Interval stall: 00:00:0.000 H:M:S, 0.0 percent
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 600.0 total, 600.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [default] **
+
+** Compaction Stats [.meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [.meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 600.0 total, 600.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [.meta] **
+
+** Compaction Stats [default] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.88 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [default] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 600.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [default] **
+
+** Compaction Stats [.meta] **
+Level    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  L0      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Sum      1/0    0.79 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+ Int      0/0    0.00 KB   0.0      0.0     0.0      0.0       0.0      0.0       0.0   0.0      0.0      0.0      0.00              0.00         0    0.000       0      0
+
+** Compaction Stats [.meta] **
+Priority    Files   Size     Score Read(GB)  Rn(GB) Rnp1(GB) Write(GB) Wnew(GB) Moved(GB) W-Amp Rd(MB/s) Wr(MB/s) Comp(sec) CompMergeCPU(sec) Comp(cnt) Avg(sec) KeyIn KeyDrop
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Uptime(secs): 600.0 total, 0.0 interval
+Flush(GB): cumulative 0.000, interval 0.000
+AddFile(GB): cumulative 0.000, interval 0.000
+AddFile(Total Files): cumulative 0, interval 0
+AddFile(L0 Files): cumulative 0, interval 0
+AddFile(Keys): cumulative 0, interval 0
+Cumulative compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Interval compaction: 0.00 GB write, 0.00 MB/s write, 0.00 GB read, 0.00 MB/s read, 0.0 seconds
+Stalls(count): 0 level0_slowdown, 0 level0_slowdown_with_compaction, 0 level0_numfiles, 0 level0_numfiles_with_compaction, 0 stop for pending_compaction_bytes, 0 slowdown for pending_compaction_bytes, 0 memtable_compaction, 0 memtable_slowdown, interval 0 total count
+
+** File Read Latency Histogram By Level [.meta] **
+2026/05/08-16:35:35.332181 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:88] Started the snapshot process -- creating snapshot in directory /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/checkpoints/cd4b8f28-5b7d-4131-9a38-1bda56654d6a
+2026/05/08-16:35:35.338845 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:104] Snapshot process -- using temporary directory /pulsar/data/standalone/bookkeeper/ranges/data/ranges/000000000000000000/000000000000000000/000000000000000000/checkpoints/cd4b8f28-5b7d-4131-9a38-1bda56654d6a.tmp
+2026/05/08-16:35:35.342199 7ffe1f282700 [/db_filesnapshot.cc:30] File Deletions Disabled
+2026/05/08-16:35:35.353536 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:115] Hard Linking /000009.sst
+2026/05/08-16:35:35.355296 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:115] Hard Linking /000010.sst
+2026/05/08-16:35:35.356229 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:122] Copying /MANIFEST-000004
+2026/05/08-16:35:35.362667 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:122] Copying /OPTIONS-000014
+2026/05/08-16:35:35.365489 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:128] Creating /CURRENT
+2026/05/08-16:35:35.367765 7ffe1f282700 [ilities/checkpoint/checkpoint_impl.cc:305] Number of log files 0
+2026/05/08-16:35:35.368344 7ffe1f282700 [/db_filesnapshot.cc:59] File Deletions Enabled
